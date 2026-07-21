@@ -1,0 +1,12 @@
+{
+  "name": "shopify-session-persist",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "save": "node save-auth-state.js",
+    "test": "node test-auth-state.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}
